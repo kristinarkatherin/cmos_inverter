@@ -1,6 +1,6 @@
 # cmos_inverter
-## REG NUM :
-## NAME :
+## REG NUM : 212226370001
+## NAME : Kristina R Katherin
 ## EXPERIMENT 2.a Design CMOS inverter and transient and OP analysis
 
 ## Aim: To Design CMOS inverter and transient and OP analysis.
@@ -51,6 +51,7 @@ Netlist and Run in the simulation window to start the Simulation.
 When simulation finishes, the transient automatically will be popped up along file.
  
 ## Waveforms:
+<img width="1600" height="847" alt="2a" src="https://github.com/user-attachments/assets/ce68cddd-fa89-4479-bc51-7607ac851266" />
 
 
 ## RESULTS:
